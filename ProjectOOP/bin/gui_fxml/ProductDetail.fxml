@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="GUI.ProductDetailController" prefWidth="400.0" prefHeight="550.0" style="-fx-background-color: #f9f9f9;">
+    <children>
+        <VBox alignment="TOP_CENTER" spacing="15.0" prefWidth="400.0">
+            <padding>
+                <Insets top="20.0" bottom="20.0" left="20.0" right="20.0"/>
+            </padding>
+
+            <!-- Hình ảnh sản phẩm -->
+            <ImageView fx:id="imgProduct" fitWidth="200.0" fitHeight="250.0" preserveRatio="true" style="-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0.5, 0, 0);" />
+
+            <!-- Tên sản phẩm -->
+            <Label fx:id="lblName" text="Product Name" textAlignment="CENTER" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+
+            <!-- Giá sản phẩm -->
+            <Label fx:id="lblPrice" text="Price" style="-fx-font-size: 16px; -fx-text-fill: #e74c3c; -fx-font-weight: bold;" />
+
+            <!-- Mô tả chung -->
+            <Label fx:id="lblDescription" text="" wrapText="true" maxWidth="350.0" style="-fx-text-fill: #555555; -fx-font-size: 13px;" />
+
+            <!-- Thông tin chi tiết (3 dòng) -->
+            <Label fx:id="lblExtra1" text="" wrapText="true" maxWidth="350.0" style="-fx-text-fill: #555555; -fx-font-size: 13px;" />
+            <Label fx:id="lblExtra2" text="" wrapText="true" maxWidth="350.0" style="-fx-text-fill: #555555; -fx-font-size: 13px;" />
+            <Label fx:id="lblExtra3" text="" wrapText="true" maxWidth="350.0" style="-fx-text-fill: #555555; -fx-font-size: 13px;" />
+
+            <!-- Nút đóng -->
+            <Button text="Đóng" onAction="#onCloseClicked" maxWidth="120.0" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 13px; -fx-background-radius: 5px;" />
+        </VBox>
+    </children>
+</AnchorPane>
