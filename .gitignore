@@ -1,0 +1,7 @@
+**/target/
+**/bin/
+**/*.class
+**/.idea/
+**/*.iml
+.tools/
+hs_err_pid*.log

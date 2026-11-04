@@ -8,6 +8,7 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
+import javafx.scene.control.Alert;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import javafx.scene.image.Image;
@@ -59,12 +60,14 @@ public class LoginController {
 		stage.centerOnScreen();
 		stage.show();
 		viewStoreController.setStage(stage);
+		return;
 		} catch(Exception exception) {
 			exception.printStackTrace();
 		}
     	
-    } else System.out.println(account+"\n--------"+password);
+    }
     		}	
+		new Alert(Alert.AlertType.WARNING, "Tên đăng nhập hoặc mật khẩu không đúng.").showAndWait();
     }
 
     @FXML

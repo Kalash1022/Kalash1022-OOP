@@ -50,7 +50,8 @@ public class ItemController {
     	ProductManagement.updateItemAfterAddingToCart(product);
     	
     	if(ProductManagement.getProductsByTitle().containsKey(this.product.getName())) {
-    		Product newProduct= ProductManagement.getProductsByTitle().get(this.product.getName()).getLast();
+    		var remaining = ProductManagement.getProductsByTitle().get(this.product.getName());
+    		Product newProduct = remaining.get(remaining.size() - 1);
     		int newQuantity= ProductManagement.getProductsByTitle().get(this.product.getName()).size();
     		this.setData(newProduct,newQuantity);
     		}else {
